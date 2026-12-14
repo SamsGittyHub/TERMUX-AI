@@ -1,0 +1,2 @@
+-keep class dev.sami.pocketagent.MainActivity
+-keep class dev.sami.pocketagent.SettingsActivity
